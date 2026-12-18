@@ -18,11 +18,4 @@ This is a signed, standalone build. It requires Android System WebView or Chrome
 <summary>Verify the APK</summary>
 
 Package name `com.uday.uk999d`
-
-SHA-256
-
-```text
-bd440b7bcd9269f62ba9dff39a143949792d6b64f03898b2859e4ded352aed3e
-```
-
 </details>
